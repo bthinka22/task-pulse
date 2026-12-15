@@ -1,0 +1,5 @@
+task-pulse/
+├── index.html   # Structure of the app
+├── style.css    # Dark-mode visual styling
+├── app.js       # Interactive task logic + LocalStorage saving
+└── README.md    # Documentation for visitors
